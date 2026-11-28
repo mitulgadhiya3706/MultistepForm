@@ -44,7 +44,7 @@ const Page1 = ({formData, setFormData}) => {
           <input 
             type="text"
             name="name"
-            value={formData.value}
+            value={formData.name}
             onChange={handleChange}
             required
             placeholder="Name"

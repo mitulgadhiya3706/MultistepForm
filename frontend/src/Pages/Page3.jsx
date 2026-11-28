@@ -1,6 +1,6 @@
 import { useNavigate } from 'react-router-dom';
 
-const Page3 = ({ formData, setFormData }) => {
+const Page3 = ({ formData, setFormData, handleSubmitForm }) => {
 
   const navigate = useNavigate();
   const hobbies = formData.hobbies ?? [];
@@ -40,9 +40,11 @@ const Page3 = ({ formData, setFormData }) => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
+    handleSubmitForm();
     navigate("/summary");
   };
 
+  
   return (
     <div className="max-w-xl mx-auto bg-white p-6 rounded shadow">
 
